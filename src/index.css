@@ -1,0 +1,50 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make body, html and React root full height */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* Main container to center content */
+.main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;       /* vertical center */
+  justify-content: center;   /* horizontal center */
+  flex-direction: column;
+  background-color: #f0f0f0; /* optional background */
+}
+
+/* Number box styling */
+.num {
+  height: 200px;
+  width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 6rem;
+  font-weight: 700;
+  color: white;
+  background-color: #222;
+  margin-bottom: 20px;       /* space between number and button */
+}
+
+/* Optional button styling */
+button {
+  padding: 5px 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 15px;
+}
+.btn{
+  display: flex;
+  gap: 2rem;
+}
